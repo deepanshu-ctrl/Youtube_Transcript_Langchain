@@ -20,9 +20,9 @@ from langchain_core.prompts import PromptTemplate
 load_dotenv()
 
 llm=ChatOpenAI(
-    api_key="sk-ba77e3958fb72909-609bdb-6a49e8eb",
-    base_url="http://localhost:20128/v1",
-    model="oc/deepseek-v4-flash-free",
+    api_key="YOUR_API_KEY",
+    base_url="URL",
+    model="MODEL_NAME",
     temperature=0.7,
 )
 
